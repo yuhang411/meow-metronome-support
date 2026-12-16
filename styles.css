@@ -35,6 +35,10 @@ a {
     text-underline-offset: 0.2em;
 }
 
+a[href^="mailto:"] {
+    overflow-wrap: anywhere;
+}
+
 .shell {
     width: min(760px, calc(100% - 32px));
     margin: 0 auto;

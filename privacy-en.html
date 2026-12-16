@@ -23,7 +23,7 @@
       <div class="hero-copy">
         <p class="eyebrow">Privacy policy</p>
         <h1>Your practice data<br>belongs to you.</h1>
-        <p class="lede">Effective August 31, 2026, and last updated September 6, 2026. Meow Metronome is a local-first practice utility. This policy explains what the current version processes and how you can manage or delete that data.</p>
+        <p class="lede">Effective August 31, 2026, and last updated December 17, 2026. Meow Metronome is a local-first practice utility. This policy explains what the current version processes and how you can manage or delete that data.</p>
       </div>
       <div class="beat-signature" aria-hidden="true">
         <div class="beat-track"><span></span><span></span><span></span><span></span></div>
@@ -39,9 +39,15 @@
       <h3>Data stored on your device</h3>
       <p>To provide the metronome, practice history, and statistics, the app stores settings such as BPM, meter, sound, and volume; randomly generated record identifiers; practice start and end times; record source and last-modified time; and state needed to recover an interrupted session. Sync enablement state, the most recent sync time, record count, and sync diagnostics are also stored locally. The developer does not automatically receive this data.</p>
 
+      <h3>Practice with books and MIDI (version 1.1 and later)</h3>
+      <p>When you practice from a book, the app saves the book and exercise, practice time, hand selection, target tempo, and the measure to resume from on your device. For each completed run, it also saves when you finished and your measured tempo when available. This lets you see your practice counts and cat stamps and pick up where you left off. Your free exercise for the day stays on this device.</p>
+      <p>You can connect a piano via USB or Bluetooth MIDI. Bluetooth access lets the app find and connect to nearby MIDI pianos. You can change this permission in Settings under Privacy &amp; Security → Bluetooth. You can also practice with the score or connect via USB without enabling Bluetooth.</p>
+      <p>The app processes key presses and releases, velocity, and timing on your device to test the connection, check notes, and analyze rhythm. It doesn’t record audio through the microphone. Individual MIDI events and device names are never added to practice history, synced through iCloud, or sent to the developer.</p>
+
       <h3>iCloud sync</h3>
-      <p>After you choose to enable sync in Settings and obtain Meow Metronome SUPER access, the app stores record identifiers, start and end times, record source, last-modified time, and deletion markers in your private Apple CloudKit database. This supports sync and conflict merging across devices signed in to the same Apple Account, and restoration after reinstalling the app.</p>
-      <p>Without a valid entitlement, the sync entry shows a switch and attempting to turn it on opens the SUPER subscription page. With a valid entitlement, the entry shows a disclosure arrow, and the detail shows current sync status and recent logs. Ending or losing membership stops future automatic reads and writes but does not automatically delete local or existing iCloud data.</p>
+      <p>When you have Meow SUPER and choose to turn on sync, the app stores record identifiers, start and end times, record source, last-modified time, and deletion markers in your private Apple CloudKit database. This supports sync and conflict merging across devices signed in to the same Apple Account, and restoration after reinstalling the app.</p>
+      <p>Starting with version 1.1, synced records include the book progress described above. Existing totals for time spent practicing, session counts, and completed runs also sync so you can continue on another device. Your daily free exercise selection does not sync.</p>
+      <p>Trying to turn on sync without SUPER opens the membership page. Once sync is on, you can check its status and recent activity. If your SUPER access ends, automatic sync pauses. Existing data stays on your device and in iCloud.</p>
       <p>The data counts against your iCloud storage. The developer does not maintain a server containing these records and cannot browse your private database in CloudKit Console.</p>
 
       <h3>Purchases and membership</h3>
@@ -59,12 +65,12 @@
       <p>The developer does not sell user data or provide it to these services for advertising, profiling, or cross-app tracking. Providers selected by the developer may process data only as needed to deliver the relevant function and must provide protection comparable to or stronger than this policy. If a future version adds another provider that can access user data, this policy and the App Store privacy information will be updated before that provider is enabled.</p>
 
       <h3>Retention and deletion</h3>
-      <p>Local practice records remain until you delete the corresponding individual record in Practice History or uninstall the app. When you delete one record, its start time, end time, and source are removed. The app retains only its random identifier and deletion time as a deletion marker so another device does not restore the deleted record. Deletion markers do not expire automatically and are not used for analytics, advertising, or profiling.</p>
+      <p>Practice records stay on your device until you delete them or uninstall the app. Deleting a record removes the session times, source, and any book progress stored with it. The app then recalculates the relevant totals. The app retains only its random identifier and deletion time as a deletion marker so another device does not restore the deleted record. Deletion markers do not expire automatically and are not used for analytics, advertising, or profiling.</p>
       <p>You can delete cloud data through system Apple Account and iCloud storage management; exact menu names may vary by system version. System-level cloud deletion does not delete local records on each device. The app stops the current sync when it detects system-level cloud deletion.</p>
       <p>The developer cannot remotely browse or delete records in your private CloudKit database, but can provide system-setting instructions by email. Because there is no developer-operated account, there is no separate app account to delete.</p>
 
       <h3>Your choices</h3>
-      <p>You may use local features without buying SUPER; try to enable member-only sync and decide whether to subscribe when the SUPER page appears; delete individual records in Practice History; manage or delete this app’s cloud data in system iCloud storage settings; or contact the developer about this policy, deletion of support emails, and data-management guidance.</p>
+      <p>You may use local features without buying SUPER; try to enable member-only sync and decide whether to subscribe when the SUPER page appears; delete individual practice records; manage or delete this app’s cloud data in system iCloud storage settings; or contact the developer about this policy, deletion of support emails, and data-management guidance.</p>
 
       <h3>Policy updates</h3>
       <p>If data handling materially changes, the developer will update this policy, in-app explanations, and App Store privacy information before enabling the new processing, and will change the date above. Any new processing that requires consent will be presented as a choice before it begins.</p>

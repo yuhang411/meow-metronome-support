@@ -23,7 +23,7 @@
       <div class="hero-copy">
         <p class="eyebrow">Privacy policy</p>
         <h1>Your practice data<br>belongs to you.</h1>
-        <p class="lede">Effective August 31, 2026, and last updated December 20, 2026. Meow Metronome is a local-first practice utility. This policy explains what the current version processes and how you can manage or delete that data.</p>
+        <p class="lede">Effective August 31, 2026, and last updated December 24, 2026. Meow Metronome is a local-first practice utility. This policy explains what the current version processes and how you can manage or delete that data.</p>
       </div>
       <div class="beat-signature" aria-hidden="true">
         <div class="beat-track"><span></span><span></span><span></span><span></span></div>
@@ -34,7 +34,7 @@
     <article class="card">
       <h2>Scope and developer</h2>
       <p>This policy applies to Meow Metronome for iOS and iPadOS. The developer is Yuhang Hui. For privacy questions, email <a href="mailto:MeowMetronome@foxmail.com?subject=Meow%20Metronome%20Privacy">MeowMetronome@foxmail.com</a>. The app does not require an account operated by the developer.</p>
-      <p>The app does not connect to a server operated by the developer. Network access is limited to optional iCloud sync through Apple CloudKit, retrieving products and verifying membership through StoreKit and the App Store, retrieving available membership plans from Apple, downloading scores from Apple based on your App Store region, and opening the App Store review page, email, or legal web pages when you choose those actions.</p>
+      <p>The app does not connect to a server operated by the developer. Network access is limited to optional iCloud sync through Apple CloudKit, sending score error reports you submit, retrieving products and verifying membership through StoreKit and the App Store, retrieving available membership plans from Apple, downloading scores from Apple based on your App Store region, and opening the App Store review page, email, or legal web pages when you choose those actions.</p>
 
       <h3>Data stored on your device</h3>
       <p>To provide the metronome, practice history, and statistics, the app stores settings such as BPM, meter, sound, and volume; randomly generated record identifiers; practice start and end times; record source and last-modified time; and state needed to recover an interrupted session. Sync enablement state, the most recent sync time, record count, and sync diagnostics are also stored locally. The developer does not automatically receive this data.</p>
@@ -53,8 +53,12 @@
       <h3>Purchases and membership</h3>
       <p>Apple processes purchases, renewals, refunds, and purchase restoration through the App Store. The app reads Apple-verified product and entitlement status at runtime. The developer does not receive card numbers, payment credentials, or complete Apple Account information.</p>
 
+      <h3>Score error reports (version 1.1.2 and later)</h3>
+      <p>To report a score error in the app, sign in to iCloud. Practice history sync can stay off. The app sends a report to the developer through Apple CloudKit only when you submit it. It includes the book and piece titles, their identifiers, the issue type, and any bar number or details you enter. The developer uses this information to check and correct the score. CloudKit associates the report with an app-specific user ID and the submission time. Reports don’t include practice records. If you choose email instead, you send the message yourself.</p>
+      <p>The developer keeps reports only as long as needed to check and correct scores and follow up on feedback. To request deletion of your report or ask a privacy question, email <a href="mailto:MeowMetronome@foxmail.com?subject=Meow%20Metronome%20Privacy">MeowMetronome@foxmail.com</a>.</p>
+
       <h3>App Store reviews and privacy contact</h3>
-      <p>The Feedback action opens the App Store review page, where Apple processes review content under its privacy policy and applicable agreements. The Email a Privacy Question action opens the system email experience. The developer receives your sender address, message, and any information you choose to attach only after you send a privacy email. This information is used only to reply and handle the request, not for advertising, profiling, or tracking.</p>
+      <p>Apple processes App Store reviews under its privacy policy and applicable agreements. When you choose to email feedback or a privacy question, the app opens an available email app on your device. The developer receives your email address, message, and any information you choose to attach only after you send the email. This information is used only to reply and handle the request, not for advertising, profiling, or tracking.</p>
       <p>Correspondence is retained only as long as reasonably needed to complete the conversation, handle related follow-up, or meet applicable legal obligations. You may request deletion by emailing the same address, except where retention is legally required.</p>
 
       <h3>Analytics, advertising, and tracking</h3>
@@ -66,17 +70,17 @@
 
       <h3>Retention and deletion</h3>
       <p>Practice records stay on your device until you delete them or uninstall the app. Deleting a record removes the session times, source, and any book progress stored with it. The app then recalculates the relevant totals. The app retains only its random identifier and deletion time as a deletion marker so another device does not restore the deleted record. Deletion markers do not expire automatically and are not used for analytics, advertising, or profiling.</p>
-      <p>You can delete cloud data through system Apple Account and iCloud storage management; exact menu names may vary by system version. System-level cloud deletion does not delete local records on each device. The app stops the current sync when it detects system-level cloud deletion.</p>
+      <p>You can delete the practice data synced to your personal iCloud account in the iCloud storage settings for your Apple Account. Menu names may vary by system version. This leaves local practice records on your devices and reports already sent to the developer intact. The app stops syncing when it detects that the synced practice data has been deleted.</p>
       <p>The developer cannot remotely browse or delete records in your private CloudKit database, but can provide system-setting instructions by email. Because there is no developer-operated account, there is no separate app account to delete.</p>
 
       <h3>Your choices</h3>
-      <p>You may use local features without buying SUPER; try to enable member-only sync and decide whether to subscribe when the SUPER page appears; delete individual practice records; manage or delete this app’s cloud data in system iCloud storage settings; or contact the developer about this policy, deletion of support emails, and data-management guidance.</p>
+      <p>You can use local features without buying SUPER. If you try to enable sync, you can decide whether to subscribe when the SUPER page appears. You can delete individual practice records in the app and manage or delete synced practice data in iCloud storage settings. You can also email the developer to ask a privacy question, request deletion of your score error reports or support emails, or get help managing your data.</p>
 
       <h3>Policy updates</h3>
       <p>If data handling materially changes, the developer will update this policy, in-app explanations, and App Store privacy information before enabling the new processing, and will change the date above. Any new processing that requires consent will be presented as a choice before it begins.</p>
 
       <h3>Terms and contact</h3>
-      <p>For privacy questions, deletion of support emails, or guidance on deleting iCloud data, email <a href="mailto:MeowMetronome@foxmail.com?subject=Meow%20Metronome%20Privacy">MeowMetronome@foxmail.com</a>. Use of Meow Metronome is also subject to the <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Standard End User License Agreement</a>.</p>
+      <p>To ask a privacy question, request deletion of a score error report or support email, or get help deleting synced practice data from iCloud, email <a href="mailto:MeowMetronome@foxmail.com?subject=Meow%20Metronome%20Privacy">MeowMetronome@foxmail.com</a>. Use of Meow Metronome is also subject to the <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Standard End User License Agreement</a>.</p>
     </article>
 
     <footer>
